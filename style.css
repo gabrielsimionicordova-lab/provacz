@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(246, 246, 202);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+footer{
+    background-color: rgb(245, 203, 152);
+    position: absolute;top: 710px;
+    height: 20px;
+    width: 1500px;
+}header{
+    background-color: rgb(245, 203, 152);
+    height: 40px;
+    width: 1500px;
+}
+img{
+    height: 300px;
+    width: 300px;
+}
+p{
+    text-decoration: dashed;
+}
